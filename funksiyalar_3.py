@@ -1,13 +1,13 @@
-def qaytim_hisobla(berilgan_pul, narx):
-    if berilgan_pul < narx:
-        print("Yetarli mablag' mavjud emas.", narx - berilgan_pul, "so'm yetishmayapti.")
-    else:
-        qaytim = berilgan_pul - narx
-        print("Xaridingiz uchun rahmat!  Qaytim:", qaytim, "so'm")
+# def qaytim_hisobla(berilgan_pul, narx):
+#     if berilgan_pul < narx:
+#         print("Yetarli mablag' mavjud emas.", narx - berilgan_pul, "so'm yetishmayapti.")
+#     else:
+#         qaytim = berilgan_pul - narx
+#         print("Xaridingiz uchun rahmat!  Qaytim:", qaytim, "so'm")
 
-qaytim_hisobla(50000, 32000)
-qaytim_hisobla(10000, 150000)
-qaytim_hisobla(100000, 100000)
+# qaytim_hisobla(50000, 32000)
+# qaytim_hisobla(10000, 150000)
+# qaytim_hisobla(100000, 100000)
 
 
 
