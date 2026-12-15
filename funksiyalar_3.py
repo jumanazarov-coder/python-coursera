@@ -19,6 +19,6 @@ def svet_hisobla(kvt):
         summa = (200* 450) + (kvt - 200) * 900
     print("Sizning to'lashingiz kerak bo'lgan summa:", summa, "so'm")
 
-sarflangan = float(input("Necha kvt elektr ishlatdingiz? "))
+sarflangan = float(input("Necha kvt elektr ishlatdingiz "))
 
 svet_hisobla(sarflangan)
